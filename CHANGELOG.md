@@ -1,5 +1,6 @@
 ### 4.4.2 (Next)
 
+* [#269](https://github.com/mongoid/mongoid-rspec/pull/269): Add GitHub Sponsors funding for @dblock and @johnnyshields - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 4.4.1 (2026/11/24)
