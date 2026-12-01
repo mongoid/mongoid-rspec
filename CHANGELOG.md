@@ -1,5 +1,6 @@
 ### 4.4.2 (Next)
 
+* [#269](https://github.com/mongoid/mongoid-rspec/pull/269): Add GitHub Sponsors funding for @dblock and @johnnyshields - [@dblock](https://github.com/dblock).
 * [#270](https://github.com/mongoid/mongoid-rspec/pull/270): Upgrade actions/checkout to v7 in the Test workflow - [@dblock](https://github.com/dblock).
 * [#272](https://github.com/mongoid/mongoid-rspec/pull/272): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
 * [#271](https://github.com/mongoid/mongoid-rspec/pull/271): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).

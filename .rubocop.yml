@@ -59,6 +59,7 @@ Naming/FileName:
   Exclude:
   - "**/*.md"
   - ".github/workflows/*.yml"
+  - ".github/FUNDING.yml"
   - lib/mongoid-rspec.rb
 
 Metrics/MethodLength:
