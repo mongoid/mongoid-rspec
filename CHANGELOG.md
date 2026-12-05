@@ -1,5 +1,6 @@
 ### 4.4.2 (Next)
 
+* [#270](https://github.com/mongoid/mongoid-rspec/pull/270): Upgrade actions/checkout to v7 in the Test workflow - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 4.4.1 (2026/11/24)
