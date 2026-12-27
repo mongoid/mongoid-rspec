@@ -124,7 +124,7 @@ RubyForge
 RubyGems
 rwz
 Sagge
-saisrinivasan
+SairamSrinivasan
 sarcilav
 shingara
 Shoulda
