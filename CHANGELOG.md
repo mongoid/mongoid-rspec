@@ -1,6 +1,7 @@
 ### 4.4.2 (Next)
 
 * [#270](https://github.com/mongoid/mongoid-rspec/pull/270): Upgrade actions/checkout to v7 in the Test workflow - [@dblock](https://github.com/dblock).
+* [#272](https://github.com/mongoid/mongoid-rspec/pull/272): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 4.4.1 (2026/11/24)
@@ -39,8 +40,8 @@
 
 * [#239](https://github.com/mongoid/mongoid-rspec/pull/239): Add support for `:if`/`:unless` validator options - [@knovoselic](https://github.com/knovoselic).
 * [#244](https://github.com/mongoid/mongoid-rspec/pull/244): Migration from TravisCI to GitHub Actions - [@skalibog](https://github.com/skalibog).
-* [#245](https://github.com/mongoid/mongoid-rspec/pull/245): Add support for Mongoid 9 - [@saisrinivasan](https://github.com/SairamSrinivasan).
-* [#246](https://github.com/mongoid/mongoid-rspec/pull/246): Add support for touch options - [@saisrinivasan](https://github.com/SairamSrinivasan).
+* [#245](https://github.com/mongoid/mongoid-rspec/pull/245): Add support for Mongoid 9 - [@SairamSrinivasan](https://github.com/SairamSrinivasan).
+* [#246](https://github.com/mongoid/mongoid-rspec/pull/246): Add support for touch options - [@SairamSrinivasan](https://github.com/SairamSrinivasan).
 
 ### 4.1.0 (2020/06/12)
 
