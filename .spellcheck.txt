@@ -26,6 +26,7 @@ COLLSCAN
 commit's
 CoverageExclusionRecord
 dblock
+Dependabot
 does't
 durran
 dwbutler
@@ -126,6 +127,7 @@ rwz
 Sagge
 SairamSrinivasan
 sarcilav
+SHAs
 shingara
 Shoulda
 shoulda
